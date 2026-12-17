@@ -3,36 +3,38 @@ import Layout from "../layouts/Layout.astro";
 
 const appStoreUrl = "https://apps.apple.com/app/id6794734410";
 
-const screenshots = [
-  { src: "/screenshots/1.webp", alt: "Fexer manual camera controls — ISO, shutter, white balance and metering rails" },
-  { src: "/screenshots/2.webp", alt: "Fexer real-time film LUT color grading with live before/after adjustments" },
-  { src: "/screenshots/3.webp", alt: "Fexer settings — RAW capture, HDR, bracketing and shutter customization" },
-];
-
 const features = [
   {
     title: "Manual controls",
-    body: "ISO, shutter speed, and focus with an auto toggle on each. White balance in Kelvin plus tint, AE lock, and four metering modes.",
+    body: "ISO, shutter speed, focus and white balance (2500–10000 K) with auto/manual switching, plus exposure compensation, pinch-to-zoom, tap-to-focus, lens switching, flash and continuous light.",
   },
   {
-    title: "21 film LUTs",
-    body: "Film, Genre, and Mood grades applied live in the viewfinder and baked into every capture — Portra 400, Tri-X, Velvia, and more.",
+    title: "21 film and color styles",
+    body: "21 looks across Essentials, Film and Atmosphere — from Portra 400 and Tri-X to Noir and Cool mist — plus Original. Adjust strength, preview live in the viewfinder as you shoot photos, and change looks anytime without touching the original. Video stays natural color.",
   },
   {
-    title: "RAW & ProRes",
-    body: "RAW / RAW+JPEG photos. Video up to 4K in HEVC, H.264, or ProRes, with GPS metadata.",
+    title: "HEIF, JPEG, RAW & ProRAW",
+    body: "Shoot HEIF, JPEG, or RAW + JPEG. On supported iPhones, enable Apple ProRAW and Live Photo; use flash Off/Auto/On and a 3 or 10 second self-timer.",
   },
   {
-    title: "Cinema viewfinder tools",
-    body: "Histogram, waveform monitor, vectorscope, focus peaking, zebra stripes, false color, and an electronic level.",
+    title: "Video up to 4K",
+    body: "Record at 1080p or up to 4K, at 30 or 60 fps, with sound. Optional location tagging embeds GPS coordinates in the movie file's own metadata.",
   },
   {
-    title: "Long exposure, burst & timelapse",
-    body: "Multi-frame long exposure up to 60 frames, 10-shot burst, configurable self-timer, and timelapse.",
+    title: "Viewfinder tools & monitors",
+    body: "Pick Histogram, Waveform or Vectorscope as your exposure monitor; add focus peaking, zebras, false color, an electronic level, composition grids (thirds, golden ratio, diagonal), and 4:3, 1:1, 4:5 or 16:9 framing.",
+  },
+  {
+    title: "Photo, Video, Burst, Light trails & Interval",
+    body: "Burst 2–30 frames, capture on an interval every 2–60 seconds until you stop, or build a 1–30 second light-trail composite — alongside standard Photo and Video modes.",
   },
   {
     title: "Non-destructive editing",
-    body: "Exposure, contrast, shadows, highlights, saturation, warmth, crop and rotation — your original capture is never touched.",
+    body: "Adjust exposure, highlights, shadows, contrast, saturation, vibrance, warmth, sharpness and vignette; crop, rotate, flip, straighten and reposition; grade eight color ranges and four curve channels; import .cube LUTs; compare with the original; undo/redo and reset. Originals stay untouched — edits are stored as a recipe and rendered on export.",
+  },
+  {
+    title: "On-device library & Photos export",
+    body: "Captures live in Fexer's on-device library: favorite, edit photos, play videos, share, delete, or save to Photos. Photos access is add-only — Fexer never reads your existing library.",
   },
 ];
 ---
@@ -43,9 +45,9 @@ const features = [
       A professional camera,<br />built for your pocket.
     </h1>
     <p class="mt-5 max-w-lg text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
-      Manual controls, real-time film color grading, and cinematic shooting
-      modes for iPhone — with the analysis tools of a dedicated camera, live
-      in your viewfinder.
+      Manual controls, 21 film and color styles, and live viewfinder scopes
+      for iPhone. Shoot HEIF, JPEG, RAW or ProRAW, capture Live Photos, and
+      record video up to 4K — then edit non-destructively.
     </p>
     <div class="mt-8 flex flex-wrap items-center gap-4">
       <a
@@ -55,23 +57,8 @@ const features = [
         Download on the App Store
       </a>
       <span class="text-sm text-neutral-500 dark:text-neutral-500"
-        >iOS 17+ &middot; Physical device required</span
+        >iOS 26+ &middot; iPhone &middot; Physical device required</span
       >
-    </div>
-  </section>
-
-  <section class="mt-14 sm:mt-16">
-    <div class="grid grid-cols-3 gap-3 sm:gap-4">
-      {
-        screenshots.map((shot) => (
-          <img
-            src={shot.src}
-            alt={shot.alt}
-            loading="lazy"
-            class="w-full rounded-2xl border border-neutral-200 shadow-sm dark:border-neutral-800"
-          />
-        ))
-      }
     </div>
   </section>
 
@@ -99,8 +86,8 @@ const features = [
     </h2>
     <p class="mt-2 max-w-xl text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
       Fexer has no accounts, no analytics, no ads, and makes no network
-      requests. Every photo, video, and edit stays on your device unless you
-      choose to share it.{" "}
+      requests. Photos, videos, and edits stay on your device unless you
+      choose to save an export to Photos or share it.{" "}
       <a href="/privacy" class="underline underline-offset-2 hover:text-neutral-900 dark:hover:text-neutral-100"
         >Read the privacy policy</a
       >.

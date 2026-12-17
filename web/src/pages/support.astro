@@ -2,7 +2,10 @@
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="Support">
+<Layout
+  title="Support"
+  description="Get help with Fexer, the manual camera app for iPhone."
+>
   <h1 class="text-2xl font-semibold tracking-tight">Support</h1>
 
   <div
@@ -18,14 +21,52 @@ import Layout from "../layouts/Layout.astro";
       <a href="mailto:nandanvarma.me@gmail.com">nandanvarma.me@gmail.com</a>
     </p>
 
+    <h2>Requirements</h2>
+    <ul>
+      <li>An iPhone running iOS 26 or later.</li>
+      <li>
+        Camera capture and video recording require a physical iPhone; the
+        Simulator uses a sample scene.
+      </li>
+      <li>
+        Video recording asks for Microphone access. Saving to Photos uses
+        add-only Photo Library access and never reads your existing library.
+      </li>
+    </ul>
+
     <h2>Before you write in</h2>
     <p>
       A few things that help me help you faster:
     </p>
     <ul>
-      <li>What iPhone model and iOS version you're on</li>
-      <li>What shooting mode or setting you were using</li>
-      <li>Steps to reproduce the issue, if it's a bug</li>
+      <li>
+        What iPhone model and iOS version you're on, and the Fexer version and
+        build (shown at the bottom of Settings)
+      </li>
+      <li>
+        Which mode and settings you were using — Photo, Video, Burst, Light
+        trails, or Interval, plus format, ProRAW, Live Photo, lens, flash, or
+        video resolution and frame rate
+      </li>
+      <li>Steps to reproduce the issue, and what you expected to happen</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <ul>
+      <li>
+        <strong>Does Fexer need an account?</strong> No. Fexer has no
+        accounts, analytics, ads, or network requests.
+      </li>
+      <li>
+        <strong>Where are my captures stored?</strong> In Fexer's on-device
+        library. You can optionally save finished captures to Photos with
+        add-only access; originals remain in Fexer.
+      </li>
+      <li>
+        <strong>Does editing change my original?</strong> No. Edits are
+        non-destructive — the original stays untouched and edited copies are
+        rendered when you save or share them.
+      </li>
     </ul>
   </div>
 </Layout>
