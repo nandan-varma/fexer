@@ -38,7 +38,7 @@ TestFlight: internal group "Internal" has automatic distribution on, so every up
 - Age rating 4+. Content Rights: no third-party content.
 - **App Privacy: "Data Not Collected"**, verified by grepping the code for `URLSession` and analytics SDKs (none). Any future network call or SDK means revisiting this; it is a compliance commitment.
 - App Review: contact Nandan Varma; sign-in not required; notes say the camera needs a physical device (no Simulator).
-- URLs: privacy `https://fexer.nandan.fyi/privacy`, support `/support`, marketing `https://fexer.nandan.fyi`. Copyright "2026 Nandan Varma". The site (Astro + Tailwind + Vercel adapter) was dropped when the app was rewritten (`CLAUDE.md`: "marketing site has not yet been rebuilt"; `.archived/` has no `web/`), so those URLs may be stale.
+- URLs: privacy `https://fexer.nandan.fyi/privacy`, support `/support`, marketing `https://fexer.nandan.fyi`. Copyright "2026 Nandan Varma". The site (`web/`, Astro + Tailwind static) was restored from `250cbf1^` and is deployed as the `fexer-site` Cloudflare Worker; its copy predates the iOS 26 rewrite and needs review.
 
 ## Open items
 - EU trader status (Digital Services Act banner in Business settings) is unresolved. It doesn't block review, but matters for EU distribution.

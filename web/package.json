@@ -9,16 +9,18 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "generate-types": "cf workers types",
+    "deploy": "cf deploy"
   },
   "dependencies": {
-    "@astrojs/vercel": "^11.0.3",
+    "@astrojs/cloudflare": "^15.0.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.5.2",
     "tailwindcss": "^4.3.3"
   },
-  "overrides": {
-    "path-to-regexp": "^6.3.0"
+  "devDependencies": {
+    "cf": "^1.1.0"
   }
 }
