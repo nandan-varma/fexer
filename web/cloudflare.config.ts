@@ -8,5 +8,6 @@ export default defineConfig({
 		compatibilityFlags: ["global_fetch_strictly_public"],
 		entrypoint,
 		domains: ["fexer.nandan.fyi"],
+		assets: { notFoundHandling: "404-page" },
 	},
 });
