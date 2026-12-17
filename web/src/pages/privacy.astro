@@ -1,10 +1,13 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
-const lastUpdated = "July 25, 2026";
+const lastUpdated = "December 17, 2026";
 ---
 
-<Layout title="Privacy Policy">
+<Layout
+  title="Privacy Policy"
+  description="How Fexer handles camera, microphone, Photos, location, and motion access. No data is collected."
+>
   <h1 class="text-2xl font-semibold tracking-tight">Privacy Policy</h1>
   <p class="mt-2 text-sm text-neutral-500 dark:text-neutral-500">
     Last updated: {lastUpdated}
@@ -14,34 +17,37 @@ const lastUpdated = "July 25, 2026";
     class="prose prose-neutral mt-8 max-w-none dark:prose-invert prose-p:leading-relaxed prose-headings:font-semibold"
   >
     <p>
-      Fexer is a camera app. It does not collect, store, or transmit any
-      personal data to the developer or to any third party. Everything Fexer
-      does happens on your device.
+      Fexer is a camera app. It does not collect or transmit any personal data
+      to the developer or to any third party. Everything Fexer does happens on
+      your device.
     </p>
 
     <h2>What Fexer accesses, and why</h2>
     <ul>
       <li>
-        <strong>Camera</strong> — to let you take photos and videos. Frames
-        are processed on-device and never leave your phone except when you
-        explicitly save or share them.
+        <strong>Camera</strong> — to preview and capture photos and videos.
+        Frames are processed on-device and never leave your device except when
+        you choose to share them.
       </li>
       <li>
-        <strong>Microphone</strong> — to record audio when you capture video.
+        <strong>Microphone</strong> — requested when you record video, to
+        record sound with your videos.
       </li>
       <li>
-        <strong>Photo Library</strong> — add-only access, to save the photos and videos you
-        export. Fexer never reads your existing library.
+        <strong>Photo Library</strong> — add-only access, to save finished
+        photos and videos to Photos. Fexer never reads your existing library.
       </li>
       <li>
-        <strong>Location (When In Use)</strong> — optional. If granted, Fexer
-        embeds GPS coordinates into a photo or video's own metadata, the same
-        way the built-in Camera app does. Location data is never sent
-        anywhere; it only ever exists inside the file on your device.
+        <strong>Location (When In Use)</strong> — optional and off by default.
+        When you turn on "Tag location" and grant access, Fexer can embed GPS
+        coordinates into a photo's EXIF metadata or a video's own metadata.
+        Location data is never sent anywhere; it is only written into the
+        capture on your device.
       </li>
       <li>
-        <strong>Motion &amp; Orientation</strong> — used locally to power the
-        electronic level / horizon indicator in the viewfinder.
+        <strong>Motion &amp; Orientation</strong> — optional and off by
+        default. When the Level overlay is turned on, device motion is used
+        locally to show the horizon level in the viewfinder.
       </li>
     </ul>
 
