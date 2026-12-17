@@ -2,6 +2,8 @@
 
 Portrait iOS camera app (SwiftUI, AVFoundation, Core Image, Metal). Swift 6 with `SWIFT_STRICT_CONCURRENCY: complete`, and `SWIFT_TREAT_WARNINGS_AS_ERRORS` and `GCC_TREAT_WARNINGS_AS_ERRORS` are both YES: any compiler warning fails the build. There is no lint step; the warnings gate is the style check.
 
+The marketing, privacy, and support site lives in `web/` (Astro static site deployed as the `fexer-site` Cloudflare Worker at fexer.nandan.fyi).
+
 `ASC.md` holds App Store Connect identifiers and release decisions. Read it before any App Store or TestFlight work.
 
 ## Xcode project
