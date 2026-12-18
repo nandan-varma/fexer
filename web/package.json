@@ -22,5 +22,10 @@
   },
   "devDependencies": {
     "cf": "^1.1.0"
+  },
+  "//overrides": "css-what is pinned to ^7 by svgo/css-select; @tailwindcss/typography pins postcss-selector-parser 6.0.10. Neither parent has a release with the patched versions yet.",
+  "overrides": {
+    "css-what": "^8.1.0",
+    "postcss-selector-parser": "^6.1.5"
   }
 }
